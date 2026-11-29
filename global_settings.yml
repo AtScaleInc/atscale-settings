@@ -8,4 +8,7 @@ overrides:
     "aggregates.create.withDistinctCounts.queryLevel.enabled": "true"
     "connection.pool.user.idleConnectionDuration": "6 hours"
     "connection.pool.idleConnectionDuration": "6 hours"
-    "aggregates.new.build.scheduled": "true"
+    "aggregates.new.build.scheduled": "false"
+    "query.cache.entry.sizeLimit": "0"
+    "aggregates.create.useIncidentalData.enabled": "false"
+    "aggregates.create.narrowing.enabled": "false"
