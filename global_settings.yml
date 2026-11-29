@@ -12,4 +12,3 @@ overrides:
     "query.cache.entry.sizeLimit": "0"
     "aggregates.create.useIncidentalData.enabled": "false"
     "aggregates.create.narrowing.enabled": "false"
-    "aggregates.compression.threshold.strategy": "joint"
